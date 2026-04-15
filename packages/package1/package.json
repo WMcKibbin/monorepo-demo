@@ -1,6 +1,6 @@
 {
   "name": "@monorepo-demo/package1",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Package 1 of the monorepo demo",
   "main": "index.js",
   "scripts": {
